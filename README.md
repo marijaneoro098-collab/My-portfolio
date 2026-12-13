@@ -25,7 +25,7 @@ Tools I Use:
 Google Workspace, Google Sheets, Gmail, Canva, CapCut
 
 My Work Samples:
-Please check my files above to see how I work.
+Please check my files below to see how I work.
 
 Thank you for visiting my portfolio. I'm hardworking, easy to train, and I always make sure the work is done correctly and on time.
 
